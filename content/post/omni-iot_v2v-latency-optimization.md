@@ -5,7 +5,6 @@ description: "12초의 긴 침묵을 2초대로. 방구석 PC로 만든 로컬 �
 socialImage: "https://htkim27.github.io/assets/omni_iot_latency_cover.png"
 tags: ["Chatbot", "V2V Latency", "Architecture Optimization"]
 ---
-
 > **[`omni-iot` Github Project](https://github.com/htkim27/omni-iot)**
 > 아이언맨의 '자비스'처럼 집 안의 기기들을 음성으로 자연스럽게 제어하는 에이전트를 상상해 본 적 있으신가요? 누구나 자유롭게 나만의 것으로 만들 수 있는 **일반 가정용 컴퓨터에서 외부 인터넷 없이 혼자서도 척척 동작하는 양방향 음성 비서**를 만들어 이 상상을 현실로 옮겨보고자 합니다.
 
