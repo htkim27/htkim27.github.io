@@ -6,6 +6,8 @@ node_modules/
 # Quartz build and cache
 .quartz-cache/
 public/
+build/
+coverage/
 
 # Logs
 logs

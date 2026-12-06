@@ -15,7 +15,6 @@ const SimpleNavigation: QuartzComponent = ({ fileData }: QuartzComponentProps) =
 
   return (
     <nav class="simple-navigation" aria-label="Main navigation">
-      {link("Profile", `${prefix}profile` as SimpleSlug)}
       {link(isEnglish ? "Posts" : "Post", `${prefix}post` as SimpleSlug)}
     </nav>
   )
