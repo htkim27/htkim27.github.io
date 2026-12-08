@@ -30,7 +30,7 @@ This is why I was obsessed with having an evaluation system in the next project.
 
 ## The Pitfalls of Premature Evaluation Optimization
 
-In March of this year, I took on a new service where users collaborate with an agent over a workspace and a virtual file system. The agent invokes tools and handles files based on chat requests, requiring us to develop a harness to control the model's behavior. Kicking off the project, I strongly insisted to the team: "This time, we must have a dedicated role for building an agent evaluation system."
+In March of this year, I took on a new service where users collaborate with an agent over a workspace and a file system. The agent invokes tools and handles files based on chat requests, requiring us to develop a harness to control the model's behavior. Kicking off the project, I strongly insisted to the team: "This time, we must have a dedicated role for building an agent evaluation system."
 
 The initial development team consisted of three people, including myself. I boldly took on the core application development alone and asked the other two to focus entirely on building the evaluation system. I wanted to get it right this time. The problem was that none of us had practical know-how in evaluating agents. Naturally, we took a top-down approach: finding similar benchmark papers, defining the evaluation methodology, and applying it to our domain. While there was research to reference, it was hard to find benchmarks that directly validated the features we were building right now.
 
